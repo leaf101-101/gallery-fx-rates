@@ -1,27 +1,27 @@
 {
   "USD": {
     "pair": "USD/ZAR",
-    "gallery_rate": 17.0583,
-    "date": "2026-12-05"
+    "gallery_rate": 17.0613,
+    "date": "2026-12-06"
   },
   "EUR": {
     "pair": "EUR/ZAR",
     "gallery_rate": 18.4836,
-    "date": "2026-12-05"
+    "date": "2026-12-06"
   },
   "GBP": {
     "pair": "GBP/ZAR",
-    "gallery_rate": 22.1669,
-    "date": "2026-12-05"
+    "gallery_rate": 22.1619,
+    "date": "2026-12-06"
   },
   "AUD": {
     "pair": "AUD/ZAR",
-    "gallery_rate": 11.2463,
-    "date": "2026-12-05"
+    "gallery_rate": 11.2476,
+    "date": "2026-12-06"
   },
   "CHF": {
     "pair": "CHF/ZAR",
-    "gallery_rate": 20.0286,
-    "date": "2026-12-05"
+    "gallery_rate": 20.0327,
+    "date": "2026-12-06"
   }
 }
